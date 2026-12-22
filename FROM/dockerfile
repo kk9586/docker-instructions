@@ -1,1 +1,2 @@
 From almalinux:9
+# It is the first instruction in docker file and it represents base OS
