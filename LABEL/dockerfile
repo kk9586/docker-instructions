@@ -3,3 +3,6 @@ LABEL author="kotesh" \
       project="docker" \
       description="docker containerization" \
       duration="10hrs"
+
+#  LABEL is used to add meta data to the image like description, who is the owner, which project.
+#  Labels are used to filter the images.
