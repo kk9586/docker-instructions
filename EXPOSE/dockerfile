@@ -1,6 +1,7 @@
 FROM almalinux:9
 RUN dnf install nginx -y
-EXPOSE 80
+EXPOSE 80 8089 8085
+
 CMD [ "nginx", "-g", "daemon off;" ]
 
 # EXPOSE instruction is used to let the users know what are the ports this container will open when it runs 
