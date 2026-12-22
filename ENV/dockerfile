@@ -1,0 +1,10 @@
+FROM almalinux:9
+ENV course="docker" \
+    duration="10hrs" \
+    name="kotesh"
+
+
+#ENV --- environment variables
+# In simple words, ENV sets default settings (key-value variable) inside a dockerfile that stay available both during the build and when the container is running 
+# where we use :
+# we use ENV whenever a container needs non-secret defaults at build or runtime. things like ports, app modes, paths or upstream targets.
